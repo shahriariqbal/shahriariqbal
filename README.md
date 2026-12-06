@@ -78,7 +78,7 @@ Contributed open source projects -
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/stride3d/stride"><img width="100%" src="assets/open-source-logo-demo-sharp/stride.png" alt="Project card: Stride" /></a>
-<p align="center"><strong><a href="https://github.com/stride3d/stride/pull/3577">PR #3577 ↗</a> · <a href="https://github.com/stride3d/stride/pull/3702">PR #3702 ↗</a> · <a href="https://github.com/stride3d/stride/pull/3874">PR #3874 ↗</a> · <a href="https://github.com/stride3d/stride-community-toolkit/pull/455">Toolkit PR #455 ↗</a></strong></p>
+<p align="center"><strong><a href="https://github.com/stride3d/stride/pull/3577">PR #3577 ↗</a> · <a href="https://github.com/stride3d/stride/pull/3702">PR #3702 ↗</a> · <a href="https://github.com/stride3d/stride/pull/3874">PR #3874 ↗</a> · <a href="https://github.com/stride3d/stride/pull/4242">PR #4242 ↗</a> · <a href="https://github.com/stride3d/stride-community-toolkit/pull/455">Toolkit PR #455 ↗</a></strong></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/mnemosyne-oss/mnemosyne"><img width="100%" src="assets/open-source-logo-demo-sharp/mnemosyne.png" alt="Project card: Mnemosyne" /></a>
